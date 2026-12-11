@@ -20,7 +20,7 @@ I led a first-principles study assessing ZnTe and CdSe as prospective tunnel bar
 
 - Built and analyzed VASP workflows for bulk, slab, bilayer, and trilayer structures
 - Investigated band alignment and metal-induced gap states across semiconductor–superconductor interfaces
-- Used Python, Jupyter, OgreInterface, and  (https://github.com/DerekDardzinski/vaspvis) for structure generation, analysis, and figure production
+- Used Python, Jupyter, OgreInterface, and [Vaspvis](https://github.com/DerekDardzinski/vaspvis)  for structure generation, analysis, and figure production
 - Prepared the complete public release of calculation inputs, processed data, workflows, and figure-generation code
 - [Data and code on Zenodo](https://doi.org/10.5281/zenodo.13901100)
 - [Publication in ACS Applied Materials & Interfaces](https://doi.org/10.1021/acsami.4c17957)
